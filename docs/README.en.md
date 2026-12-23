@@ -1,3 +1,5 @@
+<img src="assets/cover.svg" width="100%" alt="SignalCut. Python, React, FFmpeg." />
+
 # SignalCut
 
 [Português](../README.md) · **English**
