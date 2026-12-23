@@ -17,7 +17,7 @@ Faço vídeos para o TikTok, e o SignalCut nasceu disso. Ele cuida da parte repe
 </p>
 <p align="center"><sub>Quadro de um render real, gerado a partir de um vídeo de teste com fala sintética.</sub></p>
 
-> **Estado:** em desenvolvimento, uso pessoal. O pipeline completo funciona localmente e tem testes automatizados. A publicação no YouTube depende de credenciais OAuth do próprio usuário e não tem verificação automatizada contra a API real (detalhes em [Limitações](#limitações)).
+> **Estado:** funcionando. Uso nos meus próprios conteúdos. O pipeline completo roda no computador e tem testes automatizados. A publicação no YouTube depende de credenciais OAuth do próprio usuário e não tem verificação automatizada contra a API real (detalhes em [Limitações](#limitações)).
 
 ## Como funciona
 

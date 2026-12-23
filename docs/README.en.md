@@ -17,7 +17,7 @@ I make videos for TikTok, and SignalCut came out of that. It handles the repetit
 </p>
 <p align="center"><sub>Frame from a real render of a test video with synthetic speech.</sub></p>
 
-> **Status:** in development, for personal use. The full pipeline runs locally and is covered by automated tests. YouTube publishing needs your own OAuth credentials and has no automated check against the real API (see [Limitations](#limitations)).
+> **Status:** working. I use it for my own content. The full pipeline runs locally and is covered by automated tests. YouTube publishing needs your own OAuth credentials and has no automated check against the real API (see [Limitations](#limitations)).
 
 ## How it works
 
