@@ -4,7 +4,13 @@
 
 **Português** · [English](docs/README.en.md)
 
-Aplicativo desktop que transforma vídeos escolhidos pelo usuário em clipes verticais 9:16 com legenda, prontos para YouTube Shorts. Importa por URL ou arquivo local, transcreve a fala no próprio computador, corta, renderiza e, se configurado, publica os clipes por uma fila com recibos.
+Aplicativo de computador que divide um vídeo longo em clipes verticais com legenda, prontos para o YouTube Shorts. Aceita link ou arquivo, transcreve a fala no próprio computador e, se configurado, publica os clipes por uma fila.
+
+<img src="docs/assets/home.png" width="100%" alt="Tela inicial do SignalCut: campo para colar links de vídeo, fila de criação vazia e, à direita, a prévia do enquadramento vertical com legenda." />
+
+## Por que fiz
+
+Faço vídeos para o TikTok, e o SignalCut nasceu disso. Ele cuida da parte repetitiva: cortar um vídeo longo em pedaços, passar para o formato vertical e colocar legenda.
 
 <p align="center">
 <img src="docs/assets/render-9x16.png" width="220" alt="Quadro de um clipe 1080×1920 gerado pelo SignalCut: o vídeo de origem em 4:3 no centro, uma cópia desfocada preenchendo o fundo e a legenda “transcreve a fala,” queimada na parte inferior." />
@@ -147,6 +153,10 @@ Resultado em um clone limpo, em 10/11/2026 (Windows 11, Python 3.12.10, Node 24.
 | Pipeline manual pela API e worker com um MP4 de 57 s com fala sintética | 1 clipe 1080×1920 com áudio e legenda em ~11 s; transcrição em português com alguns erros, como “Signal Cote” no lugar de SignalCut |
 
 A instalação limpa revelou uma incompatibilidade: o PyAV 19 removeu um argumento usado pelo `faster-whisper` 1.2.1, e a transcrição falhava. O `pyproject.toml` agora limita `av<19`.
+
+## Como foi feito
+
+Usei agentes de IA para programar, uma etapa por vez. As regras que eles seguem estão em [`AGENTS.md`](AGENTS.md), e cada etapa passa por testes, lint e checagem de tipos.
 
 ## Limitações
 

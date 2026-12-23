@@ -4,7 +4,13 @@
 
 [Português](../README.md) · **English**
 
-A desktop app that turns videos you choose into captioned 9:16 clips for YouTube Shorts. It imports from a URL or a local file, transcribes speech on your own machine, cuts and renders the clips and, when configured, publishes them through a queue that keeps upload receipts.
+A desktop app that splits a long video into captioned vertical clips, ready for YouTube Shorts. It takes a link or a file, transcribes speech on your own machine and, when configured, publishes the clips through a queue.
+
+<img src="assets/home.png" width="100%" alt="SignalCut home screen, in Portuguese: a field for pasting video links, an empty queue and, on the right, a preview of the vertical frame with a caption." />
+
+## Why I built it
+
+I make videos for TikTok, and SignalCut came out of that. It handles the repetitive part: cutting a long video into pieces, making them vertical and adding captions.
 
 <p align="center">
 <img src="assets/render-9x16.png" width="220" alt="Frame from a 1080×1920 clip rendered by SignalCut: the source video in 4:3 at the center, a blurred copy filling the background and a Portuguese caption burned in at the bottom." />
@@ -95,6 +101,10 @@ Results from a clean clone on 10 Nov 2026 (Windows 11, Python 3.12.10, Node 24.1
 | Manual run through the API and worker with a 57 s MP4 of synthetic Portuguese speech | one 1080×1920 clip with audio and captions in about 11 s; a few transcription errors, such as “Signal Cote” for SignalCut |
 
 The clean install exposed an incompatibility: PyAV 19 dropped an argument that `faster-whisper` 1.2.1 passes, which broke transcription. `pyproject.toml` now pins `av<19`.
+
+## How it was built
+
+I used AI agents to write the code, one step at a time. The rules they follow are in [`AGENTS.md`](../AGENTS.md), and each step goes through tests, linting and type checks.
 
 ## Limitations
 
